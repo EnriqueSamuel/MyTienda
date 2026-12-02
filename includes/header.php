@@ -1,4 +1,3 @@
-
 <?php
 $tituloPagina = $tituloPagina ?? 'Mi Tienda';
 ?>

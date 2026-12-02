@@ -1,4 +1,3 @@
-
 <?php
 $paginaActual = basename($_SERVER['PHP_SELF']);
 

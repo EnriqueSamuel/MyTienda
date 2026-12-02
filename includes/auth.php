@@ -1,4 +1,3 @@
-
 <?php
 
 // Configuración segura de sesiones
