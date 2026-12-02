@@ -65,3 +65,12 @@ function requerirRol(array $roles): void
         exit('No tienes permiso para acceder a esta sección.');
     }
 }
+if (!function_exists('e')) {
+    function e($valor) {
+        return htmlspecialchars(
+            (string)($valor ?? ''),
+            ENT_QUOTES,
+            'UTF-8'
+        );
+    }
+}
