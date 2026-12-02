@@ -1,0 +1,153 @@
+
+:root {
+    --verde: #183D32;
+    --verde-claro: #315B49;
+    --amarillo: #F5C451;
+    --crema: #F8F6EF;
+    --blanco: #FFFFFF;
+    --texto: #26332D;
+    --gris: #778078;
+    --borde: #E8E9E3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--crema);
+    color: var(--texto);
+    font-family: 'Nunito', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: var(--verde);
+    color: var(--blanco);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 24px 18px;
+    transition: transform .3s ease;
+}
+
+.brand {
+    color: var(--amarillo);
+    font-size: 25px;
+    font-weight: 900;
+    margin-bottom: 35px;
+}
+
+.menu-label {
+    color: #AFC3B7;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 25px 12px 10px;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #E5EEE8;
+    padding: 12px 14px;
+    border-radius: 9px;
+    margin-bottom: 5px;
+    transition: .2s;
+}
+
+.menu-link:hover,
+.menu-link.active {
+    background: var(--verde-claro);
+    color: var(--blanco);
+}
+
+.menu-link.active {
+    border-left: 3px solid var(--amarillo);
+}
+
+.main-content {
+    margin-left: 250px;
+    min-height: 100vh;
+}
+
+.topbar {
+    background: var(--blanco);
+    border-bottom: 1px solid var(--borde);
+    padding: 17px 30px;
+}
+
+.page-content {
+    padding: 30px;
+}
+
+.stat-card {
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+    background: var(--blanco);
+    height: 100%;
+}
+
+.stat-label {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.stat-value {
+    font-size: 27px;
+    font-weight: 800;
+    margin: 10px 0 0;
+}
+
+.content-card {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+}
+
+.btn-tienda {
+    background: var(--verde);
+    color: white;
+    border: none;
+}
+
+.btn-tienda:hover {
+    background: var(--verde-claro);
+    color: white;
+}
+
+.table th {
+    color: var(--gris);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+@media (max-width: 767px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .page-content {
+        padding: 18px;
+    }
+
+    .topbar {
+        padding: 15px 18px;
+    }
+}

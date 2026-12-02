@@ -1,6 +1,8 @@
 
 <?php
 
-require_once __DIR__ . '/config/database.php';
+require_once __DIR__ . '/includes/auth.php';
 
-echo "¡Conexión exitosa con Mi Tienda!";
+requerirLogin();
+
+require_once __DIR__ . '/pages/dashboard.php';
